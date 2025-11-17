@@ -30,6 +30,7 @@ public partial class ContratacaoHospedagem : ContentPage
                 QuartoSelecionado = (Quarto)pck_quarto.SelectedItem,
                 QntAdultos = Convert.ToInt32(stp_adultos.Value),
                 QntCriancas = Convert.ToInt32(stp_criancas.Value),
+                TxtEvento = txt_evento.Text,
                 DataCheckIn = dtpck_checkin.Date,
                 DataCheckOut = dtpck_checkout.Date,
             };
@@ -55,4 +56,10 @@ public partial class ContratacaoHospedagem : ContentPage
         dtpck_checkout.MinimumDate = data_selecionada_checkin.AddDays(1);
         dtpck_checkout.MaximumDate = data_selecionada_checkin.AddMonths(6);
     }
+
+    private void Button_Clicked2(object sender, EventArgs e)
+    {
+        App.Current.MainPage = new CustoParticipante();
+    }
+
 }

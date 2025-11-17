@@ -14,27 +14,49 @@
                HorizontalTextAlignment="Center"/>
 
         <Frame Margin="10">
-            <StackLayout  Orientation="Horizontal" >
-                <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                    <Label Text="Adultos: " />
-                    <Label Text="{Binding QntAdultos}" 
-                           TextColor="{StaticResource Primary}" />
-                </HorizontalStackLayout>
+            <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
+                <Label Text="Nome do Evento: " />
+                <Label Text="{Binding TxtEvento}"
+               TextColor="{StaticResource Primary}" />
+            </HorizontalStackLayout>
+        </Frame>
 
-                <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                    <Label Text="Crianças: " />
-                    <Label Text="{Binding QntCriancas}" 
+        <Frame Margin="10" >
+
+            <StackLayout>
+
+                <Label Text="Número de Participantes"
+                   TextTransform="Uppercase"
+                   FontSize="Subtitle"
+                   TextColor="{StaticResource Primary}"/>
+
+                <StackLayout  Orientation="Horizontal" >
+
+
+
+                    <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
+                        <Label Text="Adultos: " />
+                        <Label Text="{Binding QntAdultos}" 
                            TextColor="{StaticResource Primary}" />
-                </HorizontalStackLayout>
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
+                        <Label Text="Crianças: " />
+                        <Label Text="{Binding QntCriancas}" 
+                           TextColor="{StaticResource Primary}" />
+                    </HorizontalStackLayout>
+                </StackLayout>
+
             </StackLayout>
         </Frame>
 
         <Frame Margin="10">
+            
             <Grid ColumnDefinitions="*, *, *"
                   RowDefinitions="Auto, Auto">
-                <Label Grid.Row="0" Grid.Column="0" Text="Check-in:" />
-                <Label Grid.Row="0" Grid.Column="1" Text="Check-out:" />
-                <Label Grid.Row="0" Grid.Column="2" Text="Estadia:" />
+                <Label Grid.Row="0" Grid.Column="0" Text="Data de início:" />
+                <Label Grid.Row="0" Grid.Column="1" Text="Data de término:" />
+                <Label Grid.Row="0" Grid.Column="2" Text="Duração do evento em dias:" />
 
                 <Label Grid.Row="1" Grid.Column="0" 
                        Text="{Binding DataCheckIn, StringFormat='{}{0:dd/MM/yyyy}'}"
@@ -52,7 +74,7 @@
 
         <Frame Margin="10">
             <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                <Label Text="Valor Total: " />
+                <Label Text="Custo Total: " />
                 <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'} "
                        TextColor="{StaticResource Primary}" />
             </HorizontalStackLayout>

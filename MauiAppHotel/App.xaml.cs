@@ -8,25 +8,25 @@ namespace MauiAppHotel
         {
             new Quarto()
             {
-                Descricao = "Suíte Super Luxo",
+                Descricao = "Local 1",
                 ValorDiariaAdulto = 110.0,
                 ValorDiariaCrianca = 55.0
             },
             new Quarto()
             {
-                Descricao = "Suíte Luxo",
+                Descricao = "Local 2",
                 ValorDiariaAdulto = 80.0,
                 ValorDiariaCrianca = 40.0
             },
             new Quarto()
             {
-                Descricao = "Suíte Single",
+                Descricao = "Local 3",
                 ValorDiariaAdulto = 50,
                 ValorDiariaCrianca = 25
             },
             new Quarto()
             {
-                Descricao = "Suíte Crise",
+                Descricao = "Local 4",
                 ValorDiariaAdulto = 25,
                 ValorDiariaCrianca = 12.5
             }
@@ -44,7 +44,7 @@ namespace MauiAppHotel
             var window = base.CreateWindow(activationState);
 
             window.Width = 400;
-            window.Height = 600;
+            window.Height = 700;
 
             return window;
         }

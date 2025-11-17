@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.CustoParticipante"
+             Title="Sobre"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="{StaticResource Gray300}">
+
+    <VerticalStackLayout VerticalOptions="CenterAndExpand"
+                         Padding="10"
+                         Spacing="10">
+
+        <Label Text="Custo por Participante"
+                FontFamily="Kalam"
+                FontSize="40"
+                TextColor="{StaticResource Primary}"
+                HorizontalOptions="Center" />
+
+        <Frame>
+            <VerticalStackLayout>
+                <Label Text="Local 1: Adulto por dia - R$110,00; Criança por dia - R$55,00."
+                       FontSize="Body"
+                       TextColor="{StaticResource Primary}"
+                       Margin="10" />
+
+                <Label Text="Local 2: Adulto por dia - R$80,00; Criança por dia - R$40,00."
+                       FontSize="Body"
+                       TextColor="{StaticResource Primary}"
+                       Margin="10" />
+
+                <Label Text="Local 3: Adulto por dia - R$50,00; Criança por dia - R$25,00."
+                       FontSize="Body"
+                       TextColor="{StaticResource Primary}"
+                       Margin="10" />
+
+                <Label Text="Local 4: Adulto por dia - R$25,00; Criança por dia - R$12,50"
+                       FontSize="Body"
+                       TextColor="{StaticResource Primary}"
+                       Margin="10" />
+
+                <!-- Adição de botão "Voltar" -->
+                <Button Text="Voltar"
+                        Clicked="Button_Clicked"
+                        Margin="10" />
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+
+</ContentPage>

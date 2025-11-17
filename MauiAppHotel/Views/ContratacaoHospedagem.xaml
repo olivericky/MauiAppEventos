@@ -10,13 +10,26 @@
                          Padding="10"
                          Spacing="10">
 
-        <Label Text="Cálculo da Diária"
+        <Label Text="Cadastro de Eventos"
                FontFamily="Kalam"
-               FontSize="50"
+               FontSize="40"
                TextColor="{StaticResource Primary}" />
 
         <Frame Padding="10">
+
             <VerticalStackLayout>
+
+                <VerticalStackLayout>
+                    <Label Text="Nome do evento:" />
+                    <Entry x:Name="txt_evento" Placeholder="Digite o nome do evento"
+                    BindingContext="{x:Reference txt_evento}"/>
+                </VerticalStackLayout>
+
+                <Label Text="Número de Participantes"
+                       TextTransform="Uppercase"
+                       FontSize="Subtitle"
+                       TextColor="{StaticResource Primary}"/>
+
                 <Grid RowDefinitions="Auto, Auto"
                       ColumnDefinitions="*, *, 2*">
 
@@ -52,13 +65,13 @@
                 <Frame Padding="10" Margin="10">
                     <VerticalStackLayout>
 
-                        <Label Text="Escolha sua Suíte"
+                        <Label Text="Local do Evento"
                                TextTransform="Uppercase"
                                FontSize="Subtitle"
                                TextColor="{StaticResource Primary}"/>
 
                         <Picker x:Name="pck_quarto"
-                                Title="Selecione sua Acomodação"
+                                Title="Selecione o local do evento"
                                 ItemDisplayBinding="{Binding Descricao}"/>
                     </VerticalStackLayout>
                 </Frame>
@@ -67,20 +80,20 @@
                        Margin="10">
                     <VerticalStackLayout Spacing="10">
 
-                        <Label Text="Período da Estadia"
+                        <Label Text="Período do Evento"
                                TextTransform="Uppercase"
                                FontSize="Subtitle"
                                TextColor="{StaticResource Primary}"/>
 
                         <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                            <Label Text="Check-in:" />
+                            <Label Text="Data de início:" />
                             <DatePicker x:Name="dtpck_checkin"
                                         DateSelected="dtpck_checkin_DateSelected"
                                         Format="dd/MM/yyyy" />
                         </HorizontalStackLayout>
 
                         <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
-                            <Label Text="Check-out:" />
+                            <Label Text="Data de término:" />
                             <DatePicker x:Name="dtpck_checkout"
                                         Format="dd/MM/yyyy" />
                         </HorizontalStackLayout>
@@ -88,6 +101,11 @@
                 </Frame>
 
                 <Button Text="Avançar" Clicked="Button_Clicked"   />
+
+                <!-- Adição de botão "Custo por Participante" -->
+                <Button Text="Custo por Participante"
+                        Clicked="Button_Clicked2"
+                        Margin="10" />
 
             </VerticalStackLayout>
         </Frame>

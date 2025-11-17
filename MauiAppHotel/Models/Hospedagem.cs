@@ -5,6 +5,7 @@
         public Quarto QuartoSelecionado { get; set; }
         public int QntAdultos { get; set; }
         public int QntCriancas { get; set; }
+        public string TxtEvento { get; set; }
         public DateTime DataCheckIn { get; set; }
         public DateTime DataCheckOut { get; set; }
         public int Estadia
